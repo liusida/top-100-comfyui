@@ -27,7 +27,7 @@ None
 <a href='https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite'>
 <img src="https://avatars.githubusercontent.com/u/7365912?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
 
-**Stars**: `2.0k` | **Created at**: `2026-12-06`
+**Stars**: `2.0k` | **Created at**: `2026-12-08`
 
 
 Nodes related to video workflows

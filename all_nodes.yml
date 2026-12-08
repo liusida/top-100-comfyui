@@ -177,6 +177,7 @@ ADE_VisualizeContextOptions: -1
 ADE_VisualizeContextOptionsK: -1
 ADE_VisualizeContextOptionsKAdv: -1
 ADE_VisualizeContextOptionsSCustom: -1
+AILab_AlphaAnything: -1
 AILab_Canvas: -1
 AILab_ColorInput: -1
 AILab_ColorToMask: -1
@@ -208,7 +209,9 @@ AILab_MaskExtractor: -1
 AILab_MaskOverlay: -1
 AILab_MaskPreview: -1
 AILab_MaskToList: -1
+AILab_MultiMatte: -1
 AILab_Preview: -1
+AILab_RMBG3: -1
 AILab_ReferenceLatentMask: -1
 AILab_Resolution_Selector: -1
 AILab_SDMatte: -1
@@ -832,6 +835,9 @@ CreateVoronoiMask: 0
 Critic: 1
 Crop (mtb): 0
 CropMask: 0
+CropRegionEqualMarginDetailerHookProvider: -1
+CropRegionMultipleDetailerHookProvider: -1
+CropRegionXYFactorDetailerHookProvider: -1
 CrossFadeImages: 0
 CrossFadeImagesMulti: -1
 CustomCombo: -1
@@ -1147,6 +1153,8 @@ GetMaskSizeAndCount: 1
 GetPreviewOverrideFramesKJ: -1
 GetTrackRange: -1
 GetVideoComponents: -1
+GetWorkflowKJ: -1
+GigaAMASREngineNode: -1
 GoogleTranslateCLIPTextEncodeNode: 0
 GoogleTranslateTextNode: 0
 GradientImage: 0
@@ -1482,6 +1490,7 @@ ImagesPrompt_: 0
 ImpactAssembleSEGS: 4
 ImpactAssembleSEGSList: -1
 ImpactBoolean: -1
+ImpactBoundingBoxesToSEGS: -1
 ImpactCombineConditionings: 0
 ImpactCompare: 14
 ImpactConcatConditionings: 0
@@ -1516,6 +1525,7 @@ ImpactImageBatchToImageList: 44
 ImpactImageInfo: 16
 ImpactInt: 38
 ImpactInversedSwitch: 4
+ImpactIsNotEmptyMask: -1
 ImpactIsNotEmptySEGS: 0
 ImpactKSamplerAdvancedBasicPipe: 5
 ImpactKSamplerBasicPipe: 14
@@ -1532,12 +1542,15 @@ ImpactMakeTileSEGS: 3
 ImpactMinMax: 12
 ImpactNeg: 12
 ImpactNegativeConditioningPlaceholder: -1
+ImpactNode: -1
 ImpactNodeSetMuteState: 0
 ImpactQueueTrigger: 0
 ImpactQueueTriggerCountdown: 0
 ImpactRemoteBoolean: 0
 ImpactRemoteInt: 0
 ImpactSAM2VideoDetectorSEGS: -1
+ImpactSAM3VideoDetectorSEGS: -1
+ImpactSEGSApplyCropRegionHook: -1
 ImpactSEGSClassify: 0
 ImpactSEGSConcat: 0
 ImpactSEGSIntersectionFilter: -1
@@ -1548,6 +1561,7 @@ ImpactSEGSNMSFilter: -1
 ImpactSEGSOrderedFilter: 11
 ImpactSEGSPicker: 0
 ImpactSEGSRangeFilter: 0
+ImpactSEGSToBoundingBoxes: -1
 ImpactSEGSToMaskBatch: 1
 ImpactSEGSToMaskList: 7
 ImpactScaleBy_BBOX_SEG_ELT: 0
@@ -1816,6 +1830,7 @@ LatentKeyframeTiming: 11
 LatentMultiply: 0
 LatentOperationSharpen: -1
 LatentOperationTonemapReinhard: -1
+LatentPatchGridRemoveKJ: -1
 LatentPixelScale: 2
 LatentReceiver: 2
 LatentRotate: 0
@@ -2292,6 +2307,7 @@ MiDaS Mask Image: 0
 MiDaS Model Loader: 6
 MiDaS-DepthMapPreprocessor: 95
 MiDaS-NormalMapPreprocessor: 35
+MingImagePromptBuilderKJ: -1
 MiniMaxChunkFeedForward: -1
 MiniMaxH3MemoryEfficientSageAttentionPatch: -1
 MiniMaxH3PromptWeight: -1
@@ -2340,6 +2356,7 @@ ModelSamplingContinuousV: -1
 ModelSamplingDiscrete: 96
 ModelSamplingFlux: -1
 ModelSamplingLTXV: -1
+ModelSamplingPresetLM: -1
 ModelSamplingSD3: 0
 ModelSamplingSD3Advanced+: -1
 ModelSamplingStableCascade: 1
@@ -2721,6 +2738,7 @@ SEGSPaste: 26
 SEGSPreview: 36
 SEGSPreviewCNet: 0
 SEGSRangeFilterDetailerHookProvider: 0
+SEGSRoundCornersDetailerHookProvider: -1
 SEGSSwitch: 0
 SEGSToImageList: 26
 SEGSUpscaler: 0
@@ -2773,6 +2791,7 @@ SamplerSelectHelper+: -1
 SamplerSelfRefineVideo: -1
 Samples Passthrough (Stat System): 0
 SamplingPercentToSigma: -1
+SamplingSizeDetailerHookProvider: -1
 Save Gif (mtb): 3
 Save Image Grid (mtb): 0
 Save Image Sequence (mtb): 7
@@ -2948,6 +2967,7 @@ SimpleMathInt+: -1
 SimpleMathPercent+: -1
 SimpleMathSlider+: -1
 SimpleMathSliderLowRes+: -1
+SkipDiTBlocksKJ: -1
 SkipLayerGuidanceDiT: -1
 SkipLayerGuidanceDiTSimple: -1
 SkipLayerGuidanceSD3: -1
@@ -3165,6 +3185,7 @@ TextOutputs: -1
 TextSplitByDelimiter: 1
 TextToNumber: 0
 TextToSRTBuilderNode: -1
+TextWildcardSource: -1
 ThresholdMask: 4
 TilePreprocessor: 45
 Tiled Upscaler Script: 1
@@ -3328,6 +3349,11 @@ VNCCSSamplerSchedulerPicker: -1
 VNCCSSheetExtractor: -1
 VNCCSSheetManager: -1
 VNCCSStylePreviewTest: -1
+VNCCS_AdditionalPoses: -1
+VNCCS_AdditionalPosesGenerator: -1
+VNCCS_BackgroundCreator: -1
+VNCCS_BackgroundGenerator: -1
+VNCCS_CGCreator: -1
 VNCCS_CharacterCloneGenerator: -1
 VNCCS_CharacterGenerator: -1
 VNCCS_ClothesGenerator: -1
@@ -3346,6 +3372,8 @@ VNCCS_MigrationAssistant: -1
 VNCCS_MultilineText: -1
 VNCCS_Pipe: -1
 VNCCS_PoseGenerator: -1
+VNCCS_PoseManager: -1
+VNCCS_PoseStudio: -1
 VNCCS_PromptConcat: -1
 VNCCS_QWEN_Encoder: -1
 VNCCS_QuadSplitter: -1
@@ -3355,6 +3383,8 @@ VNCCS_Service_Emotions_Generator: -1
 VNCCS_String: -1
 VNCCS_VLAnalyzer: -1
 VNCCS_Variable: -1
+VNCCS_WorldMirrorV2Loader: -1
+VNCCS_WorldMirrorV2Reconstruction: -1
 VPScheduler: 0
 VRAM_Debug: 1
 Vae Decode (mtb): 3
@@ -3575,6 +3605,9 @@ Yoloworld_ModelLoader_Zho: 20
 ZImageFunControlnet: -1
 Zoe-DepthMapPreprocessor: 65
 Zoe_DepthAnythingPreprocessor: 6
+Zonos3MiniDeliveryNode: -1
+Zonos3MiniEngineNode: -1
+Zonos3MiniVoiceCharacteristicsNode: -1
 _AccumulateNode: -1
 _AccumulationToImageBatch: -1
 _BatchOps: -1
