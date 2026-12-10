@@ -7,7 +7,7 @@
 <a href='https://github.com/pythongosssss/ComfyUI-Custom-Scripts'>
 <img src="https://avatars.githubusercontent.com/u/125205205?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/pythongosssss/ComfyUI-Custom-Scripts
 
-**Stars**: `3.3k` | **Created at**: `2026-12-09`
+**Stars**: `3.3k` | **Created at**: `2026-12-10`
 
 
 Enhancements & experiments for ComfyUI, mostly focusing on UI features
