@@ -40,7 +40,7 @@ A user-friendly plug-in that makes it easy to generate stable diffusion images i
 <a href='https://github.com/Comfy-Org/ComfyUI'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI
 
-**Stars**: `152.1k` | **Created at**: `2023-01-17`
+**Stars**: `152.2k` | **Created at**: `2023-01-17`
 
 
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
@@ -312,17 +312,6 @@ ComfyUI's ControlNet Auxiliary Preprocessors
  - [Zoe-DepthMapPreprocessor🌟](node_examples/Zoe-DepthMapPreprocessor.md), <sub>[Zoe_DepthAnythingPreprocessor](node_examples/Zoe_DepthAnythingPreprocessor.md)</sub>
 </details>
 
-
-## nerdyrodent/AVeryComfyNerd
-
-
-<a href='https://github.com/nerdyrodent/AVeryComfyNerd'>
-<img src="https://avatars.githubusercontent.com/u/74688049?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/nerdyrodent/AVeryComfyNerd
-
-**Stars**: `1.3k` | **Created at**: `2023-08-17` | **Tags**: `Resources`
-
-
-ComfyUI related stuff and things
 
 ## Kosinkadink/ComfyUI-AnimateDiff-Evolved
 
@@ -1486,7 +1475,18 @@ Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & Com
 <a href='https://github.com/sfumato-ai/tela'>
 <img src="https://avatars.githubusercontent.com/u/357903575?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/sfumato-ai/tela
 
-**Stars**: `2.6k` | **Created at**: `2026-11-29`
+**Stars**: `2.7k` | **Created at**: `2026-11-29`
 
 
 Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
+
+## catmariusantor2/awesome-nsfw-ai-generators
+
+
+<a href='https://github.com/catmariusantor2/awesome-nsfw-ai-generators'>
+<img src="https://avatars.githubusercontent.com/u/367327061?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/catmariusantor2/awesome-nsfw-ai-generators
+
+**Stars**: `1.4k` | **Created at**: `2026-12-10`
+
+
+AI porn generator & NSFW AI generator list 2026, ranked by category at https://aicompanionexplorer.com : uncensored image, video, hentai and chat tools, local open-source stack (ComfyUI, Wan, SillyTavern) and hosted platforms (Candy AI, OurDream AI, Joi AI). Adults 18+.
