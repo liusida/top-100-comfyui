@@ -40,7 +40,7 @@ A user-friendly plug-in that makes it easy to generate stable diffusion images i
 <a href='https://github.com/Comfy-Org/ComfyUI'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI
 
-**Stars**: `152.2k` | **Created at**: `2023-01-17`
+**Stars**: `152.4k` | **Created at**: `2023-01-17`
 
 
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
@@ -1251,7 +1251,7 @@ A comprehensive ComfyUI integration for Microsoft's VibeVoice text-to-speech mod
 <a href='https://github.com/AHEKOT/ComfyUI_VNCCS'>
 <img src="https://avatars.githubusercontent.com/u/119136212?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/AHEKOT/ComfyUI_VNCCS
 
-**Stars**: `1.8k` | **Created at**: `2025-09-27`
+**Stars**: `1.9k` | **Created at**: `2025-09-27`
 
 
 Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allows you to create unique characters with a consistent appearance across all images, which was previously a challenging task when using neural networks.
@@ -1365,7 +1365,7 @@ TripoSplat converts a single 2D image into high-quality and variable number of 3
 <a href='https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director'>
 <img src="https://avatars.githubusercontent.com/u/149470765?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director
 
-**Stars**: `3.1k` | **Created at**: `2026-08-04`
+**Stars**: `3.2k` | **Created at**: `2026-08-04`
 
 
 Multi-segment MiniMax H3 Director for official ComfyUI MiniMax-H3
@@ -1442,7 +1442,7 @@ Open-source Higgsfield on ComfyUI: 120 image, video, VFX and audio apps, every m
 <a href='https://github.com/D3voz/openjutsu'>
 <img src="https://avatars.githubusercontent.com/u/139697969?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/D3voz/openjutsu
 
-**Stars**: `2.9k` | **Created at**: `2026-10-26`
+**Stars**: `3.0k` | **Created at**: `2026-10-26`
 
 
 One-click character swap for videos: an open-source, local Higgsfield Genjutsu alternative built on ComfyUI and MiniMax H3, with FLUX.3 Klein relighting.
@@ -1475,7 +1475,7 @@ Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & Com
 <a href='https://github.com/sfumato-ai/tela'>
 <img src="https://avatars.githubusercontent.com/u/357903575?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/sfumato-ai/tela
 
-**Stars**: `2.7k` | **Created at**: `2026-11-29`
+**Stars**: `2.8k` | **Created at**: `2026-11-29`
 
 
 Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
