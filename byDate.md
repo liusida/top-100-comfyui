@@ -40,7 +40,7 @@ A user-friendly plug-in that makes it easy to generate stable diffusion images i
 <a href='https://github.com/Comfy-Org/ComfyUI'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI
 
-**Stars**: `152.6k` | **Created at**: `2023-01-17`
+**Stars**: `152.7k` | **Created at**: `2023-01-17`
 
 
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
@@ -162,7 +162,7 @@ some wyrde workflows for comfyUI
 <a href='https://github.com/Comfy-Org/ComfyUI-Manager'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI-Manager
 
-**Stars**: `17.1k` | **Created at**: `2023-04-23`
+**Stars**: `17.2k` | **Created at**: `2023-04-23`
 
 
 ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.
@@ -1464,7 +1464,7 @@ One-click character swap for videos: an open-source, local Higgsfield Genjutsu a
 <a href='https://github.com/anhao/ai-pose-gallery-zh'>
 <img src="https://avatars.githubusercontent.com/u/9844218?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/anhao/ai-pose-gallery-zh
 
-**Stars**: `10.9k` | **Created at**: `2026-10-27`
+**Stars**: `11.0k` | **Created at**: `2026-10-27`
 
 
 Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
@@ -1486,7 +1486,7 @@ Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery
 <a href='https://github.com/sfumato-ai/tela'>
 <img src="https://avatars.githubusercontent.com/u/357903575?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/sfumato-ai/tela
 
-**Stars**: `2.8k` | **Created at**: `2026-11-29`
+**Stars**: `2.9k` | **Created at**: `2026-11-29`
 
 
 Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
