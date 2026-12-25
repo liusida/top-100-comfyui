@@ -297,6 +297,7 @@ AudioAnalyzerNode: -1
 AudioAnalyzerOptionsNode: -1
 AudioConcat: -1
 AudioConcatenate: -1
+AudioCppEngineNode: -1
 AudioEncoderEncode: -1
 AudioEncoderLoader: -1
 AudioMerge: -1
