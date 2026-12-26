@@ -178,6 +178,7 @@ ADE_VisualizeContextOptionsK: -1
 ADE_VisualizeContextOptionsKAdv: -1
 ADE_VisualizeContextOptionsSCustom: -1
 AILab_AlphaAnything: -1
+AILab_BiRefNetV2: -1
 AILab_Canvas: -1
 AILab_ColorInput: -1
 AILab_ColorToMask: -1
@@ -292,6 +293,7 @@ ArgosTranslateTextNode: 0
 ArtGallery_Zho: 0
 ArtistsImage_Zho: 8
 Assistant: 2
+Audio8TTSEngineNode: -1
 AudioAdjustVolume: -1
 AudioAnalyzerNode: -1
 AudioAnalyzerOptionsNode: -1
@@ -1298,8 +1300,10 @@ IPAdapterUnifiedLoaderCommunity: 0
 IPAdapterUnifiedLoaderFaceID: 39
 IPAdapterWeights: 7
 IPAdapterWeightsFromStrategy: 1
+Ideogram46EditPromptBuilderKJ: -1
 Ideogram4OptimizationsKJ: -1
 Ideogram4PromptBuilderKJ: -1
+Ideogram4PromptWeight: -1
 IdeogramV1: -1
 IdeogramV2: -1
 IdeogramV3: -1
@@ -2193,6 +2197,7 @@ LoraStackerLM: -1
 LoraSyntaxToPath: -1
 LoraTextLoaderLM: -1
 LoraTriggerWordsLM: -1
+LoraWildcardSelector: -1
 LoraWildcardSource: -1
 LorapathLoader: -1
 LorasForFluxParams+: -1
@@ -2603,10 +2608,13 @@ RandomUNETLoaderLM: -1
 ReActorBuildFaceModel: 4
 ReActorCinematicEnhancer: -1
 ReActorFaceBoost: -1
+ReActorFacePasteBack: -1
 ReActorFaceSimilarity: -1
 ReActorFaceSwap: 95
+ReActorFaceSwapExtract: -1
 ReActorFaceSwapOpt: 4
 ReActorImageDublicator: 0
+ReActorImageLoaderFromPath: -1
 ReActorLoadFaceModel: 28
 ReActorMakeFaceModelBatch: 0
 ReActorMaskHelper: 1
@@ -2647,6 +2655,7 @@ RegionalPrompt: 12
 RegionalSampler: 12
 RegionalSamplerAdvanced: 0
 RegionalStyleModelApply: -1
+ReleaseTTSModelsNode: -1
 RemBGSession+: 33
 RemapDepth: 3
 RemapImageRange: 6
@@ -2713,6 +2722,7 @@ SAM Parameters Combine: 0
 SAM2Segment: -1
 SAM3Segment: -1
 SAMDetectorCombined: 26
+SAMDetectorPoints: -1
 SAMDetectorSegmented: 14
 SAMLoader: 98
 SAMModelLoader (segment anything): 33
@@ -3070,6 +3080,7 @@ TTP_text_mix: -1
 TTPlanet_TileGF_Preprocessor: 0
 TTPlanet_TileSimple_Preprocessor: 0
 TTPlanet_Tile_Preprocessor_Simple: -1
+TadaEngineNode: -1
 TavernPresetLoader: -1
 TavernStyleLLM: -1
 TeaCache: -1
@@ -3346,9 +3357,11 @@ VHS_VideoInfoLoaded: 1
 VHS_VideoInfoSource: 0
 VNCCSChromaKey: -1
 VNCCSChromaKeyExperimental: -1
+VNCCSLoadVAE: -1
 VNCCSSamplerSchedulerPicker: -1
 VNCCSSheetExtractor: -1
 VNCCSSheetManager: -1
+VNCCSSnapback: -1
 VNCCSStylePreviewTest: -1
 VNCCS_AdditionalPoses: -1
 VNCCS_AdditionalPosesGenerator: -1
@@ -3421,6 +3434,9 @@ VisualizeLoss: -1
 VisualizeSigmasKJ: -1
 VocalRemovalNode: -1
 VoiceFixerNode: -1
+VoxCPMDatasetPrepNode: -1
+VoxCPMEngineNode: -1
+VoxCPMTrainingConfigNode: -1
 VoxelToMesh: -1
 VoxelToMeshBasic: -1
 WD14Tagger|pysssss: 82
