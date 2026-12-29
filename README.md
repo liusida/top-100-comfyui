@@ -1,7 +1,7 @@
 
 This repository automatically updates a list of the top 100 repositories related to ComfyUI based on the number of stars on GitHub.
 
-### Automatically updated on: 2026-12-28
+### Automatically updated on: 2026-12-29
 ### Repositories by Tag:
 - [Core](tags/Core.md) (1)
 - [Custom Nodes](tags/CustomNodes.md) (28)
@@ -27,7 +27,7 @@ This repository automatically updates a list of the top 100 repositories related
 <a href='https://github.com/Comfy-Org/ComfyUI'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI
 
-**Stars**: `153.5k` | **Created at**: `2023-01-17` | **Last updated**: `2026-12-28`
+**Stars**: `153.7k` | **Created at**: `2023-01-17` | **Last updated**: `2026-12-29`
 
 
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 <a href='https://github.com/ATH-MaaS/Pixelle-Video'>
 <img src="https://avatars.githubusercontent.com/u/172576026?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/ATH-MaaS/Pixelle-Video
 
-**Stars**: `31.1k` | **Created at**: `2025-11-07` | **Last updated**: `2026-12-28`
+**Stars**: `31.2k` | **Created at**: `2025-11-07` | **Last updated**: `2026-12-29`
 
 
 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine
@@ -49,7 +49,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 <a href='https://github.com/Comfy-Org/ComfyUI-Manager'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI-Manager
 
-**Stars**: `17.2k` | **Created at**: `2023-04-23` | **Last updated**: `2026-12-28`
+**Stars**: `17.2k` | **Created at**: `2023-04-23` | **Last updated**: `2026-12-29`
 
 
 ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.
@@ -60,7 +60,7 @@ ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It
 <a href='https://github.com/anhao/ai-pose-gallery-zh'>
 <img src="https://avatars.githubusercontent.com/u/9844218?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/anhao/ai-pose-gallery-zh
 
-**Stars**: `12.2k` | **Created at**: `2026-10-27` | **Last updated**: `2026-12-28`
+**Stars**: `12.8k` | **Created at**: `2026-10-27` | **Last updated**: `2026-12-29`
 
 
 Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
@@ -71,7 +71,7 @@ Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery
 <a href='https://github.com/LykosAI/StabilityMatrix'>
 <img src="https://avatars.githubusercontent.com/u/136279213?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/LykosAI/StabilityMatrix
 
-**Stars**: `9.2k` | **Created at**: `2023-06-13` | **Last updated**: `2026-12-28` | **Tags**: `Integration`
+**Stars**: `9.2k` | **Created at**: `2023-06-13` | **Last updated**: `2026-12-29` | **Tags**: `Integration`
 
 
 Multi-Platform Package Manager for Stable Diffusion
@@ -86,7 +86,7 @@ Multi-Platform Package Manager for Stable Diffusion
 <a href='https://github.com/Osmantic/ODS'>
 <img src="https://avatars.githubusercontent.com/u/262014141?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Osmantic/ODS
 
-**Stars**: `8.3k` | **Created at**: `2026-02-09` | **Last updated**: `2026-12-28`
+**Stars**: `8.3k` | **Created at**: `2026-02-09` | **Last updated**: `2026-12-29`
 
 
 Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows
@@ -97,7 +97,7 @@ Local AI on your own hardware: models, chat, agents, and workflows for Linux, Ap
 <a href='https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO'>
 <img src="https://avatars.githubusercontent.com/u/140084057?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO
 
-**Stars**: `8.1k` | **Created at**: `2024-03-06` | **Last updated**: `2026-12-27` | **Tags**: `Workflow Examples` `Chinese Language`
+**Stars**: `8.1k` | **Created at**: `2024-03-06` | **Last updated**: `2026-12-28` | **Tags**: `Workflow Examples` `Chinese Language`
 
 
 我的 ComfyUI 工作流合集 | My ComfyUI workflows collection
@@ -119,7 +119,7 @@ fast-stable-diffusion + DreamBooth
 <a href='https://github.com/ddean2009/MoneyPrinterPlus'>
 <img src="https://avatars.githubusercontent.com/u/13955545?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/ddean2009/MoneyPrinterPlus
 
-**Stars**: `7.5k` | **Created at**: `2024-05-09` | **Last updated**: `2026-12-28`
+**Stars**: `7.5k` | **Created at**: `2024-05-09` | **Last updated**: `2026-12-29`
 
 
 AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频发布到抖音,快手,小红书,视频号上,赚钱从来没有这么容易过! 支持本地语音模型chatTTS,fasterwhisper,GPTSoVITS,支持云语音：Azure,阿里云,腾讯云。支持Stable diffusion,comfyUI直接AI生图。Generate short videos with one click using AI LLM,print money together! support:chatTTS,faster-whisper,GPTSoVITS,Azure,tencent Cloud,Ali Cloud.
@@ -130,22 +130,33 @@ AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频�
 <a href='https://github.com/AbdullahAlfaraj/Auto-Photoshop-StableDiffusion-Plugin'>
 <img src="https://avatars.githubusercontent.com/u/7842232?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/AbdullahAlfaraj/Auto-Photoshop-StableDiffusion-Plugin
 
-**Stars**: `7.3k` | **Created at**: `2022-12-20` | **Last updated**: `2026-12-26` | **Tags**: `Integration`
+**Stars**: `7.3k` | **Created at**: `2022-12-20` | **Last updated**: `2026-12-28` | **Tags**: `Integration`
 
 
 A user-friendly plug-in that makes it easy to generate stable diffusion images inside Photoshop using either Automatic or ComfyUI as a backend.
 # TOP 11 - 15
 
-<details><summary>Star History for TOP 11 - 15</summary><a href="https://api.star-history.com/svg?repos=kijai/ComfyUI-WanVideoWrapper,wiltodelta/remove-ai-watermarks,11cafe/jaaz,cubiq/ComfyUI_IPAdapter_plus,Arekejoker/qwen21-nsfw-pose-skill&type=Date"><img src="https://api.star-history.com/svg?repos=kijai/ComfyUI-WanVideoWrapper,wiltodelta/remove-ai-watermarks,11cafe/jaaz,cubiq/ComfyUI_IPAdapter_plus,Arekejoker/qwen21-nsfw-pose-skill&type=Date" alt="Star History Chart" width="500"></a></details>
+<details><summary>Star History for TOP 11 - 15</summary><a href="https://api.star-history.com/svg?repos=wiltodelta/remove-ai-watermarks,kijai/ComfyUI-WanVideoWrapper,11cafe/jaaz,cubiq/ComfyUI_IPAdapter_plus,Arekejoker/qwen21-nsfw-pose-skill&type=Date"><img src="https://api.star-history.com/svg?repos=wiltodelta/remove-ai-watermarks,kijai/ComfyUI-WanVideoWrapper,11cafe/jaaz,cubiq/ComfyUI_IPAdapter_plus,Arekejoker/qwen21-nsfw-pose-skill&type=Date" alt="Star History Chart" width="500"></a></details>
 
 
-## 11. kijai/ComfyUI-WanVideoWrapper
+## 11. wiltodelta/remove-ai-watermarks
+
+
+<a href='https://github.com/wiltodelta/remove-ai-watermarks'>
+<img src="https://avatars.githubusercontent.com/u/1192743?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/wiltodelta/remove-ai-watermarks
+
+**Stars**: `6.9k` | **Created at**: `2026-03-25` | **Last updated**: `2026-12-29`
+
+
+Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.
+
+## 12. kijai/ComfyUI-WanVideoWrapper
 
 
 <a href='https://github.com/kijai/ComfyUI-WanVideoWrapper'>
 <img src="https://avatars.githubusercontent.com/u/40791699?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/kijai/ComfyUI-WanVideoWrapper
 
-**Stars**: `6.9k` | **Created at**: `2025-02-25` | **Last updated**: `2026-12-27`
+**Stars**: `6.9k` | **Created at**: `2025-02-25` | **Last updated**: `2026-12-28`
 
 
 None
@@ -167,24 +178,13 @@ None
 </details>
 
 
-## 12. wiltodelta/remove-ai-watermarks
-
-
-<a href='https://github.com/wiltodelta/remove-ai-watermarks'>
-<img src="https://avatars.githubusercontent.com/u/1192743?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/wiltodelta/remove-ai-watermarks
-
-**Stars**: `6.9k` | **Created at**: `2026-03-25` | **Last updated**: `2026-12-28`
-
-
-Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.
-
 ## 13. 11cafe/jaaz
 
 
 <a href='https://github.com/11cafe/jaaz'>
 <img src="https://avatars.githubusercontent.com/u/152708197?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/11cafe/jaaz
 
-**Stars**: `6.8k` | **Created at**: `2025-06-01` | **Last updated**: `2026-12-28`
+**Stars**: `6.8k` | **Created at**: `2025-06-01` | **Last updated**: `2026-12-29`
 
 
 The world's first open-source multimodal creative assistant  This is a substitute for Canva and Manus that prioritizes privacy and is usable locally.
@@ -195,7 +195,7 @@ The world's first open-source multimodal creative assistant  This is a substitut
 <a href='https://github.com/cubiq/ComfyUI_IPAdapter_plus'>
 <img src="https://avatars.githubusercontent.com/u/427614?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/cubiq/ComfyUI_IPAdapter_plus
 
-**Stars**: `6.2k` | **Created at**: `2023-08-30` | **Last updated**: `2026-12-27` | **Tags**: `Custom Nodes`
+**Stars**: `6.2k` | **Created at**: `2023-08-30` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 None
@@ -212,7 +212,7 @@ None
 <a href='https://github.com/Arekejoker/qwen21-nsfw-pose-skill'>
 <img src="https://avatars.githubusercontent.com/u/131444687?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Arekejoker/qwen21-nsfw-pose-skill
 
-**Stars**: `6.1k` | **Created at**: `2026-10-13` | **Last updated**: `2026-12-28`
+**Stars**: `6.1k` | **Created at**: `2026-10-13` | **Last updated**: `2026-12-29`
 
 
 Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 288 组在线姿势参考 + 12 库角色参考（5,703 条，按需下载）
@@ -249,7 +249,7 @@ SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User-Interface,
 <a href='https://github.com/comfyanonymous/ComfyUI_examples'>
 <img src="https://avatars.githubusercontent.com/u/121283862?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/comfyanonymous/ComfyUI_examples
 
-**Stars**: `4.8k` | **Created at**: `2023-01-30` | **Last updated**: `2026-12-27` | **Tags**: `Workflow Examples`
+**Stars**: `4.8k` | **Created at**: `2023-01-30` | **Last updated**: `2026-12-29` | **Tags**: `Workflow Examples`
 
 
 Examples of ComfyUI workflows
@@ -260,7 +260,7 @@ Examples of ComfyUI workflows
 <a href='https://github.com/city96/ComfyUI-GGUF'>
 <img src="https://avatars.githubusercontent.com/u/125218114?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/city96/ComfyUI-GGUF
 
-**Stars**: `4.4k` | **Created at**: `2024-08-15` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes`
+**Stars**: `4.4k` | **Created at**: `2024-08-15` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 GGUF Quantization support for native ComfyUI models
@@ -280,7 +280,7 @@ GGUF Quantization support for native ComfyUI models
 <a href='https://github.com/Lightricks/ComfyUI-LTXVideo'>
 <img src="https://avatars.githubusercontent.com/u/3170348?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Lightricks/ComfyUI-LTXVideo
 
-**Stars**: `4.4k` | **Created at**: `2024-11-21` | **Last updated**: `2026-12-27`
+**Stars**: `4.4k` | **Created at**: `2024-11-21` | **Last updated**: `2026-12-29`
 
 
 LTX-Video Support for ComfyUI
@@ -363,7 +363,7 @@ An extensive node suite that enables ComfyUI to process 3D inputs (Mesh & UV Tex
 <a href='https://github.com/rgthree/rgthree-comfy'>
 <img src="https://avatars.githubusercontent.com/u/476360?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/rgthree/rgthree-comfy
 
-**Stars**: `3.8k` | **Created at**: `2023-08-14` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes`
+**Stars**: `3.8k` | **Created at**: `2023-08-14` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 Making ComfyUI more comfortable!
@@ -391,7 +391,7 @@ Improved AnimateDiff for ComfyUI and Advanced Sampling Support
 
 # TOP 26 - 30
 
-<details><summary>Star History for TOP 26 - 30</summary><a href="https://api.star-history.com/svg?repos=kijai/ComfyUI-KJNodes,ltdrdata/ComfyUI-Impact-Pack,pythongosssss/ComfyUI-Custom-Scripts,chflame163/ComfyUI_LayerStyle,sfumato-ai/tela&type=Date"><img src="https://api.star-history.com/svg?repos=kijai/ComfyUI-KJNodes,ltdrdata/ComfyUI-Impact-Pack,pythongosssss/ComfyUI-Custom-Scripts,chflame163/ComfyUI_LayerStyle,sfumato-ai/tela&type=Date" alt="Star History Chart" width="500"></a></details>
+<details><summary>Star History for TOP 26 - 30</summary><a href="https://api.star-history.com/svg?repos=kijai/ComfyUI-KJNodes,ltdrdata/ComfyUI-Impact-Pack,sfumato-ai/tela,pythongosssss/ComfyUI-Custom-Scripts,chflame163/ComfyUI_LayerStyle&type=Date"><img src="https://api.star-history.com/svg?repos=kijai/ComfyUI-KJNodes,ltdrdata/ComfyUI-Impact-Pack,sfumato-ai/tela,pythongosssss/ComfyUI-Custom-Scripts,chflame163/ComfyUI_LayerStyle&type=Date" alt="Star History Chart" width="500"></a></details>
 
 
 ## 26. kijai/ComfyUI-KJNodes
@@ -400,7 +400,7 @@ Improved AnimateDiff for ComfyUI and Advanced Sampling Support
 <a href='https://github.com/kijai/ComfyUI-KJNodes'>
 <img src="https://avatars.githubusercontent.com/u/40791699?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/kijai/ComfyUI-KJNodes
 
-**Stars**: `3.6k` | **Created at**: `2023-09-28` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes`
+**Stars**: `3.6k` | **Created at**: `2023-09-28` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 Various custom nodes for ComfyUI
@@ -437,7 +437,7 @@ Various custom nodes for ComfyUI
 <a href='https://github.com/ltdrdata/ComfyUI-Impact-Pack'>
 <img src="https://avatars.githubusercontent.com/u/128333288?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/ltdrdata/ComfyUI-Impact-Pack
 
-**Stars**: `3.4k` | **Created at**: `2023-03-30` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes`
+**Stars**: `3.4k` | **Created at**: `2023-03-30` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 Custom nodes pack for ComfyUI This custom node helps to conveniently enhance images through Detector, Detailer, Upscaler, Pipe, and more.
@@ -466,13 +466,24 @@ Custom nodes pack for ComfyUI This custom node helps to conveniently enhance ima
 </details>
 
 
-## 28. pythongosssss/ComfyUI-Custom-Scripts
+## 28. sfumato-ai/tela
+
+
+<a href='https://github.com/sfumato-ai/tela'>
+<img src="https://avatars.githubusercontent.com/u/357903575?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/sfumato-ai/tela
+
+**Stars**: `3.3k` | **Created at**: `2026-11-29` | **Last updated**: `2026-12-29`
+
+
+Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
+
+## 29. pythongosssss/ComfyUI-Custom-Scripts
 
 
 <a href='https://github.com/pythongosssss/ComfyUI-Custom-Scripts'>
 <img src="https://avatars.githubusercontent.com/u/125205205?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/pythongosssss/ComfyUI-Custom-Scripts
 
-**Stars**: `3.3k` | **Created at**: `2023-03-06` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes` `Management`
+**Stars**: `3.3k` | **Created at**: `2023-03-06` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes` `Management`
 
 
 Enhancements & experiments for ComfyUI, mostly focusing on UI features
@@ -487,13 +498,13 @@ Enhancements & experiments for ComfyUI, mostly focusing on UI features
 </details>
 
 
-## 29. chflame163/ComfyUI_LayerStyle
+## 30. chflame163/ComfyUI_LayerStyle
 
 
 <a href='https://github.com/chflame163/ComfyUI_LayerStyle'>
 <img src="https://avatars.githubusercontent.com/u/130118553?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/chflame163/ComfyUI_LayerStyle
 
-**Stars**: `3.2k` | **Created at**: `2024-01-17` | **Last updated**: `2026-12-27` | **Tags**: `Custom Nodes`
+**Stars**: `3.2k` | **Created at**: `2024-01-17` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes`
 
 
 A set of nodes for ComfyUI that can composite layer and mask to achieve Photoshop like functionality.
@@ -502,17 +513,6 @@ A set of nodes for ComfyUI that can composite layer and mask to achieve Photosho
  - <sub>[LayerColor: AutoAdjust](node_examples/LayerColor_AutoAdjust.md)</sub>, <sub>LayerColor: AutoAdjustV2</sub>, <sub>[LayerColor: AutoBrightness](node_examples/LayerColor_AutoBrightness.md)</sub>, <sub>[LayerColor: Brightness & Contrast](node_examples/LayerColor_Brightness_&_Contrast.md)</sub>, <sub>LayerColor: BrightnessContrastV2</sub>, <sub>[LayerColor: Color of Shadow & Highlight](node_examples/LayerColor_Color_of_Shadow_&_Highlight.md)</sub>, <sub>[LayerColor: ColorAdapter](node_examples/LayerColor_ColorAdapter.md)</sub>, <sub>[LayerColor: ColorBalance](node_examples/LayerColor_ColorBalance.md)</sub>, <sub>LayerColor: ColorofShadowHighlightV2</sub>, <sub>[LayerColor: ColorTemperature](node_examples/LayerColor_ColorTemperature.md)</sub>, <sub>[LayerColor: Exposure](node_examples/LayerColor_Exposure.md)</sub>, <sub>[LayerColor: Gamma](node_examples/LayerColor_Gamma.md)</sub>, <sub>[LayerColor: HSV](node_examples/LayerColor_HSV.md)</sub>, <sub>[LayerColor: LAB](node_examples/LayerColor_LAB.md)</sub>, <sub>[LayerColor: Levels](node_examples/LayerColor_Levels.md)</sub>, <sub>[LayerColor: LUT Apply](node_examples/LayerColor_LUT_Apply.md)</sub>, <sub>LayerColor: Negative</sub>, <sub>[LayerColor: RGB](node_examples/LayerColor_RGB.md)</sub>, <sub>[LayerColor: YUV](node_examples/LayerColor_YUV.md)</sub>, <sub>LayerFilter: AddGrain</sub>, <sub>[LayerFilter: ChannelShake](node_examples/LayerFilter_ChannelShake.md)</sub>, <sub>[LayerFilter: ColorMap](node_examples/LayerFilter_ColorMap.md)</sub>, <sub>LayerFilter: DistortDisplace</sub>, <sub>[LayerFilter: Film](node_examples/LayerFilter_Film.md)</sub>, <sub>LayerFilter: FilmV2</sub>, <sub>[LayerFilter: GaussianBlur](node_examples/LayerFilter_GaussianBlur.md)</sub>, <sub>LayerFilter: GaussianBlurV2</sub>, <sub>LayerFilter: HalfTone</sub>, <sub>[LayerFilter: HDREffects](node_examples/LayerFilter_HDREffects.md)</sub>, <sub>[LayerFilter: LightLeak](node_examples/LayerFilter_LightLeak.md)</sub>, <sub>[LayerFilter: MotionBlur](node_examples/LayerFilter_MotionBlur.md)</sub>, <sub>[LayerFilter: Sharp & Soft](node_examples/LayerFilter_Sharp_&_Soft.md)</sub>, <sub>[LayerFilter: SkinBeauty](node_examples/LayerFilter_SkinBeauty.md)</sub>, <sub>[LayerFilter: SoftLight](node_examples/LayerFilter_SoftLight.md)</sub>, <sub>[LayerFilter: WaterColor](node_examples/LayerFilter_WaterColor.md)</sub>, <sub>[LayerMask: BlendIf Mask](node_examples/LayerMask_BlendIf_Mask.md)</sub>, <sub>[LayerMask: CreateGradientMask](node_examples/LayerMask_CreateGradientMask.md)</sub>, <sub>LayerMask: DrawRoundedRectangle</sub>, <sub>[LayerMask: ImageToMask](node_examples/LayerMask_ImageToMask.md)</sub>, <sub>LayerMask: LoadSegformerModel</sub>, <sub>[LayerMask: MaskBoxDetect](node_examples/LayerMask_MaskBoxDetect.md)</sub>, <sub>LayerMask: MaskBoxExtend</sub>, <sub>[LayerMask: MaskByColor](node_examples/LayerMask_MaskByColor.md)</sub>, <sub>[LayerMask: MaskEdgeShrink](node_examples/LayerMask_MaskEdgeShrink.md)</sub>, <sub>[LayerMask: MaskEdgeUltraDetail](node_examples/LayerMask_MaskEdgeUltraDetail.md)</sub>, <sub>[LayerMask: MaskEdgeUltraDetail V2](node_examples/LayerMask_MaskEdgeUltraDetail_V2.md)</sub>, <sub>LayerMask: MaskEdgeUltraDetail V3</sub>, <sub>[LayerMask: MaskGradient](node_examples/LayerMask_MaskGradient.md)</sub>, <sub>LayerMask: MaskGrain</sub>, <sub>[LayerMask: MaskGrow](node_examples/LayerMask_MaskGrow.md)</sub>, <sub>[LayerMask: MaskInvert](node_examples/LayerMask_MaskInvert.md)</sub>, <sub>[LayerMask: MaskMotionBlur](node_examples/LayerMask_MaskMotionBlur.md)</sub>, <sub>[LayerMask: MaskPreview](node_examples/LayerMask_MaskPreview.md)</sub>, <sub>[LayerMask: MaskStroke](node_examples/LayerMask_MaskStroke.md)</sub>, <sub>[LayerMask: PixelSpread](node_examples/LayerMask_PixelSpread.md)</sub>, <sub>[LayerMask: RemBgUltra](node_examples/LayerMask_RemBgUltra.md)</sub>, <sub>[LayerMask: RmBgUltra V2](node_examples/LayerMask_RmBgUltra_V2.md)</sub>, <sub>[LayerMask: SegformerB2ClothesUltra](node_examples/LayerMask_SegformerB2ClothesUltra.md)</sub>, <sub>LayerMask: SegformerClothesPipelineLoader</sub>, <sub>LayerMask: SegformerClothesSetting</sub>, <sub>LayerMask: SegformerFashionPipelineLoader</sub>, <sub>LayerMask: SegformerFashionSetting</sub>, <sub>LayerMask: SegformerUltraV2</sub>, <sub>LayerMask: SegformerUltraV3</sub>, <sub>[LayerMask: Shadow & Highlight Mask](node_examples/LayerMask_Shadow_&_Highlight_Mask.md)</sub>, <sub>LayerMask: ShadowHighlightMaskV2</sub>, <sub>[LayerStyle: ColorOverlay](node_examples/LayerStyle_ColorOverlay.md)</sub>, <sub>[LayerStyle: ColorOverlay V2](node_examples/LayerStyle_ColorOverlay_V2.md)</sub>, <sub>[LayerStyle: DropShadow](node_examples/LayerStyle_DropShadow.md)</sub>, <sub>[LayerStyle: DropShadow V2](node_examples/LayerStyle_DropShadow_V2.md)</sub>, <sub>LayerStyle: DropShadow V3</sub>, <sub>LayerStyle: Gradient Map</sub>, <sub>[LayerStyle: GradientOverlay](node_examples/LayerStyle_GradientOverlay.md)</sub>, <sub>[LayerStyle: GradientOverlay V2](node_examples/LayerStyle_GradientOverlay_V2.md)</sub>, <sub>[LayerStyle: InnerGlow](node_examples/LayerStyle_InnerGlow.md)</sub>, <sub>[LayerStyle: InnerGlow V2](node_examples/LayerStyle_InnerGlow_V2.md)</sub>, <sub>[LayerStyle: InnerShadow](node_examples/LayerStyle_InnerShadow.md)</sub>, <sub>[LayerStyle: InnerShadow V2](node_examples/LayerStyle_InnerShadow_V2.md)</sub>, <sub>[LayerStyle: OuterGlow](node_examples/LayerStyle_OuterGlow.md)</sub>, <sub>[LayerStyle: OuterGlow V2](node_examples/LayerStyle_OuterGlow_V2.md)</sub>, <sub>[LayerStyle: Stroke](node_examples/LayerStyle_Stroke.md)</sub>, <sub>[LayerStyle: Stroke V2](node_examples/LayerStyle_Stroke_V2.md)</sub>, <sub>LayerUtility: AnyRerouter</sub>, <sub>[LayerUtility: BatchSelector](node_examples/LayerUtility_BatchSelector.md)</sub>, <sub>[LayerUtility: Boolean](node_examples/LayerUtility_Boolean.md)</sub>, <sub>[LayerUtility: BooleanOperator](node_examples/LayerUtility_BooleanOperator.md)</sub>, <sub>LayerUtility: BooleanOperatorV2</sub>, <sub>LayerUtility: CheckMask</sub>, <sub>LayerUtility: CheckMaskV2</sub>, <sub>LayerUtility: ChoiceTextPreset</sub>, <sub>[LayerUtility: ColorImage](node_examples/LayerUtility_ColorImage.md)</sub>, <sub>[LayerUtility: ColorImage V2](node_examples/LayerUtility_ColorImage_V2.md)</sub>, <sub>LayerUtility: ColorName</sub>, <sub>[LayerUtility: ColorPicker](node_examples/LayerUtility_ColorPicker.md)</sub>, <sub>[LayerUtility: CropBoxResolve](node_examples/LayerUtility_CropBoxResolve.md)</sub>, <sub>[LayerUtility: CropByMask](node_examples/LayerUtility_CropByMask.md)</sub>, <sub>[LayerUtility: CropByMask V2](node_examples/LayerUtility_CropByMask_V2.md)</sub>, <sub>LayerUtility: CropByMask V3</sub>, <sub>[LayerUtility: ExtendCanvas](node_examples/LayerUtility_ExtendCanvas.md)</sub>, <sub>[LayerUtility: ExtendCanvasV2](node_examples/LayerUtility_ExtendCanvasV2.md)</sub>, <sub>[LayerUtility: Float](node_examples/LayerUtility_Float.md)</sub>, <sub>LayerUtility: FluxKontextImageScale</sub>, <sub>[LayerUtility: GetImageSize](node_examples/LayerUtility_GetImageSize.md)</sub>, <sub>LayerUtility: GetMainColors</sub>, <sub>LayerUtility: GetMainColorsV2</sub>, <sub>LayerUtility: GradientImage</sub>, <sub>[LayerUtility: GradientImage V2](node_examples/LayerUtility_GradientImage_V2.md)</sub>, <sub>LayerUtility: GrayValue</sub>, <sub>[LayerUtility: HLFrequencyDetailRestore](node_examples/LayerUtility_HLFrequencyDetailRestore.md)</sub>, <sub>LayerUtility: HSV Value</sub>, <sub>LayerUtility: ICMask</sub>, <sub>LayerUtility: ICMaskCropBack</sub>, <sub>LayerUtility: If</sub>, <sub>LayerUtility: ImageBatchToList</sub>, <sub>[LayerUtility: ImageBlend](node_examples/LayerUtility_ImageBlend.md)</sub>, <sub>[LayerUtility: ImageBlend V2](node_examples/LayerUtility_ImageBlend_V2.md)</sub>, <sub>[LayerUtility: ImageBlendAdvance](node_examples/LayerUtility_ImageBlendAdvance.md)</sub>, <sub>[LayerUtility: ImageBlendAdvance V2](node_examples/LayerUtility_ImageBlendAdvance_V2.md)</sub>, <sub>LayerUtility: ImageBlendAdvance V3</sub>, <sub>[LayerUtility: ImageChannelMerge](node_examples/LayerUtility_ImageChannelMerge.md)</sub>, <sub>[LayerUtility: ImageChannelSplit](node_examples/LayerUtility_ImageChannelSplit.md)</sub>, <sub>[LayerUtility: ImageCombineAlpha](node_examples/LayerUtility_ImageCombineAlpha.md)</sub>, <sub>LayerUtility: ImageCompositeHandleMask</sub>, <sub>[LayerUtility: ImageHub](node_examples/LayerUtility_ImageHub.md)</sub>, <sub>LayerUtility: ImageListToBatch</sub>, <sub>[LayerUtility: ImageMaskScaleAs](node_examples/LayerUtility_ImageMaskScaleAs.md)</sub>, <sub>LayerUtility: ImageMaskScaleAsV2</sub>, <sub>[LayerUtility: ImageOpacity](node_examples/LayerUtility_ImageOpacity.md)</sub>, <sub>LayerUtility: ImageReel</sub>, <sub>LayerUtility: ImageReelComposit</sub>, <sub>[LayerUtility: ImageRemoveAlpha](node_examples/LayerUtility_ImageRemoveAlpha.md)</sub>, <sub>LayerUtility: ImageScaleByAspectRatio</sub>, <sub>[LayerUtility: ImageScaleByAspectRatio V2](node_examples/LayerUtility_ImageScaleByAspectRatio_V2.md)</sub>, <sub>[LayerUtility: ImageScaleRestore](node_examples/LayerUtility_ImageScaleRestore.md)</sub>, <sub>[LayerUtility: ImageScaleRestore V2](node_examples/LayerUtility_ImageScaleRestore_V2.md)</sub>, <sub>[LayerUtility: ImageShift](node_examples/LayerUtility_ImageShift.md)</sub>, <sub>LayerUtility: ImageTaggerSave</sub>, <sub>LayerUtility: ImageTaggerSaveV2</sub>, <sub>[LayerUtility: Integer](node_examples/LayerUtility_Integer.md)</sub>, <sub>[LayerUtility: LayerImageTransform](node_examples/LayerUtility_LayerImageTransform.md)</sub>, <sub>[LayerUtility: LayerMaskTransform](node_examples/LayerUtility_LayerMaskTransform.md)</sub>, <sub>LayerUtility: LoadImagesFromPath</sub>, <sub>LayerUtility: LoadVQAModel</sub>, <sub>LayerUtility: NameToColor</sub>, <sub>LayerUtility: NanoBananaImageScale</sub>, <sub>[LayerUtility: NumberCalculator](node_examples/LayerUtility_NumberCalculator.md)</sub>, <sub>LayerUtility: NumberCalculatorV2</sub>, <sub>LayerUtility: Pad Image Batch to 8n+1</sub>, <sub>LayerUtility: PadImageBatch</sub>, <sub>[LayerUtility: PrintInfo](node_examples/LayerUtility_PrintInfo.md)</sub>, <sub>[LayerUtility: PurgeVRAM](node_examples/LayerUtility_PurgeVRAM.md)</sub>, <sub>LayerUtility: PurgeVRAM V2</sub>, <sub>LayerUtility: QueueStop</sub>, <sub>LayerUtility: RandomGenerator</sub>, <sub>LayerUtility: RandomGeneratorV2</sub>, <sub>LayerUtility: Restore Pad Image Batch</sub>, <sub>[LayerUtility: RestoreCropBox](node_examples/LayerUtility_RestoreCropBox.md)</sub>, <sub>LayerUtility: RestorePadImageBatch</sub>, <sub>[LayerUtility: RGB Value](node_examples/LayerUtility_RGB_Value.md)</sub>, <sub>LayerUtility: RoundedRectangle</sub>, <sub>[LayerUtility: Seed](node_examples/LayerUtility_Seed.md)</sub>, <sub>[LayerUtility: SimpleTextImage](node_examples/LayerUtility_SimpleTextImage.md)</sub>, <sub>LayerUtility: String</sub>, <sub>LayerUtility: StringCondition</sub>, <sub>LayerUtility: SwitchCase</sub>, <sub>[LayerUtility: TextBox](node_examples/LayerUtility_TextBox.md)</sub>, <sub>[LayerUtility: TextImage](node_examples/LayerUtility_TextImage.md)</sub>, <sub>LayerUtility: TextImage V2</sub>, <sub>[LayerUtility: TextJoin](node_examples/LayerUtility_TextJoin.md)</sub>, <sub>LayerUtility: TextJoinV2</sub>, <sub>LayerUtility: TextPreseter</sub>, <sub>LayerUtility: VQAPrompt</sub>, <sub>[LayerUtility: XY to Percent](node_examples/LayerUtility_XY_to_Percent.md)</sub>
 </details>
 
-
-## 30. sfumato-ai/tela
-
-
-<a href='https://github.com/sfumato-ai/tela'>
-<img src="https://avatars.githubusercontent.com/u/357903575?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/sfumato-ai/tela
-
-**Stars**: `3.2k` | **Created at**: `2026-11-29` | **Last updated**: `2026-12-28`
-
-
-Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
 # TOP 31 - 35
 
 <details><summary>Star History for TOP 31 - 35</summary><a href="https://api.star-history.com/svg?repos=hero8152/Infinite-Canvas,AIMixer/ComfyUI_MiniMaxH3_Director,numz/ComfyUI-SeedVR2_VideoUpscaler,D3voz/openjutsu,nunchux-ai/ComfyUI-nunchaku&type=Date"><img src="https://api.star-history.com/svg?repos=hero8152/Infinite-Canvas,AIMixer/ComfyUI_MiniMaxH3_Director,numz/ComfyUI-SeedVR2_VideoUpscaler,D3voz/openjutsu,nunchux-ai/ComfyUI-nunchaku&type=Date" alt="Star History Chart" width="500"></a></details>
@@ -535,7 +535,7 @@ Supports comfyui/API calls/modelscope calls
 <a href='https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director'>
 <img src="https://avatars.githubusercontent.com/u/149470765?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director
 
-**Stars**: `3.2k` | **Created at**: `2026-08-04` | **Last updated**: `2026-12-28`
+**Stars**: `3.2k` | **Created at**: `2026-08-04` | **Last updated**: `2026-12-29`
 
 
 Multi-segment MiniMax H3 Director for official ComfyUI MiniMax-H3
@@ -546,7 +546,7 @@ Multi-segment MiniMax H3 Director for official ComfyUI MiniMax-H3
 <a href='https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler'>
 <img src="https://avatars.githubusercontent.com/u/800903?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler
 
-**Stars**: `3.1k` | **Created at**: `2025-06-20` | **Last updated**: `2026-12-27`
+**Stars**: `3.1k` | **Created at**: `2025-06-20` | **Last updated**: `2026-12-29`
 
 
 Official SeedVR2 Video Upscaler for ComfyUI
@@ -562,7 +562,7 @@ Official SeedVR2 Video Upscaler for ComfyUI
 <a href='https://github.com/D3voz/openjutsu'>
 <img src="https://avatars.githubusercontent.com/u/139697969?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/D3voz/openjutsu
 
-**Stars**: `3.0k` | **Created at**: `2026-10-26` | **Last updated**: `2026-12-28`
+**Stars**: `3.0k` | **Created at**: `2026-10-26` | **Last updated**: `2026-12-29`
 
 
 One-click character swap for videos: an open-source, local Higgsfield Genjutsu alternative built on ComfyUI and MiniMax H3, with FLUX.3 Klein relighting.
@@ -573,7 +573,7 @@ One-click character swap for videos: an open-source, local Higgsfield Genjutsu a
 <a href='https://github.com/nunchux-ai/ComfyUI-nunchaku'>
 <img src="https://avatars.githubusercontent.com/u/220671840?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/nunchux-ai/ComfyUI-nunchaku
 
-**Stars**: `2.9k` | **Created at**: `2025-03-12` | **Last updated**: `2026-12-26`
+**Stars**: `2.9k` | **Created at**: `2025-03-12` | **Last updated**: `2026-12-28`
 
 
 ComfyUI Plugin of Nunchaku
@@ -588,7 +588,7 @@ ComfyUI Plugin of Nunchaku
 <a href='https://github.com/heshengtao/super-agent-party'>
 <img src="https://avatars.githubusercontent.com/u/20573295?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/heshengtao/super-agent-party
 
-**Stars**: `2.9k` | **Created at**: `2025-03-08` | **Last updated**: `2026-12-28`
+**Stars**: `2.9k` | **Created at**: `2025-03-08` | **Last updated**: `2026-12-29`
 
 
 ⭐ All-in-one AI companion! Super Agent Party = Self hosted neuro sama + openclaw! ⭐ 全能AI伴侣！超级智能体派对 = 自托管neuro sama + openclaw!
@@ -599,7 +599,7 @@ ComfyUI Plugin of Nunchaku
 <a href='https://github.com/yolain/ComfyUI-Easy-Use'>
 <img src="https://avatars.githubusercontent.com/u/73304135?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/yolain/ComfyUI-Easy-Use
 
-**Stars**: `2.9k` | **Created at**: `2023-12-10` | **Last updated**: `2026-12-27` | **Tags**: `Custom Nodes` `Chinese Language`
+**Stars**: `2.9k` | **Created at**: `2023-12-10` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes` `Chinese Language`
 
 
 In order to make it easier to use the ComfyUI, I have made some optimizations and integrations to some commonly used nodes.
@@ -616,7 +616,7 @@ In order to make it easier to use the ComfyUI, I have made some optimizations an
 <a href='https://github.com/atuizz/posewear'>
 <img src="https://avatars.githubusercontent.com/u/126986640?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/atuizz/posewear
 
-**Stars**: `2.8k` | **Created at**: `2026-10-30` | **Last updated**: `2026-12-28`
+**Stars**: `2.9k` | **Created at**: `2026-10-30` | **Last updated**: `2026-12-29`
 
 
 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser
@@ -638,7 +638,7 @@ FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Auto
 <a href='https://github.com/PowerHouseMan/ComfyUI-AdvancedLivePortrait'>
 <img src="https://avatars.githubusercontent.com/u/177083328?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/PowerHouseMan/ComfyUI-AdvancedLivePortrait
 
-**Stars**: `2.7k` | **Created at**: `2024-07-31` | **Last updated**: `2026-12-25` | **Tags**: `Custom Nodes` `Video`
+**Stars**: `2.7k` | **Created at**: `2024-07-31` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes` `Video`
 
 
 None
@@ -662,7 +662,7 @@ None
 <a href='https://github.com/yawiii/ComfyUI-Prompt-Assistant'>
 <img src="https://avatars.githubusercontent.com/u/82788731?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/yawiii/ComfyUI-Prompt-Assistant
 
-**Stars**: `2.6k` | **Created at**: `2025-06-06` | **Last updated**: `2026-12-28`
+**Stars**: `2.6k` | **Created at**: `2025-06-06` | **Last updated**: `2026-12-29`
 
 
 提示词小助手可以一键调用智谱、硅基流动、gemini、本地ollama、百度等大语言模型服务，实现提示词翻译、润色扩写、图片反推。支持提示词预设实现一键插入、历史提示词查找等功能。是一个全能型提示词插件。The Prompt Assistant enables one-click access to LLMs/VLMs for prompt translation, expansion, and image captioning. It also supports one-click preset insertion and historical prompt search.
@@ -698,7 +698,7 @@ None
 <a href='https://github.com/neuregex/freefield'>
 <img src="https://avatars.githubusercontent.com/u/47640766?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/neuregex/freefield
 
-**Stars**: `2.5k` | **Created at**: `2026-10-20` | **Last updated**: `2026-12-28`
+**Stars**: `2.5k` | **Created at**: `2026-10-20` | **Last updated**: `2026-12-29`
 
 
 Open-source Higgsfield on ComfyUI: 120 image, video, VFX and audio apps, every model open weights; runs on Modal or your own GPU
@@ -735,7 +735,7 @@ A powerful tool that translates ComfyUI workflows into executable Python code.
 <a href='https://github.com/heshengtao/comfyui_LLM_party'>
 <img src="https://avatars.githubusercontent.com/u/20573295?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/heshengtao/comfyui_LLM_party
 
-**Stars**: `2.4k` | **Created at**: `2024-04-13` | **Last updated**: `2026-12-27` | **Tags**: `Custom Nodes` `LLM`
+**Stars**: `2.4k` | **Created at**: `2024-04-13` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes` `LLM`
 
 
 LLM Agent Framework in ComfyUI includes MCP sever, Omost,GPT-sovits, ChatTTS,GOT-OCR2.0, and FLUX prompt nodes,access to Feishu,discord,and adapts to all llms with similar openai / aisuite interfaces, such as o1,ollama, gemini, grok, qwen, GLM, deepseek, kimi,doubao. Adapted to local llms, vlm, gguf such as llama-3.3 Janus-Pro, Linkage graphRAG
@@ -783,7 +783,7 @@ LLM Agent Framework in ComfyUI includes MCP sever, Omost,GPT-sovits, ChatTTS,GOT
 <a href='https://github.com/6174/comflowyspace'>
 <img src="https://avatars.githubusercontent.com/u/3872872?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/6174/comflowyspace
 
-**Stars**: `2.3k` | **Created at**: `2023-11-25` | **Last updated**: `2026-12-21` | **Tags**: `Integration`
+**Stars**: `2.3k` | **Created at**: `2023-11-25` | **Last updated**: `2026-12-28` | **Tags**: `Integration`
 
 
 Comflowyspace is an intuitive, user-friendly, open-source AI tool for generating images and videos, democratizing access to AI technology.
@@ -794,7 +794,7 @@ Comflowyspace is an intuitive, user-friendly, open-source AI tool for generating
 <a href='https://github.com/1038lab/ComfyUI-RMBG'>
 <img src="https://avatars.githubusercontent.com/u/129358391?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/1038lab/ComfyUI-RMBG
 
-**Stars**: `2.3k` | **Created at**: `2024-11-14` | **Last updated**: `2026-12-27`
+**Stars**: `2.3k` | **Created at**: `2024-11-14` | **Last updated**: `2026-12-29`
 
 
 A ComfyUI custom node for image & video background removal, alpha matting, and segmentation, supporting BiRefNet V2, AlphaAnything, RMBG-3.0/2.0, VRMBG-3.0, MultiMatte, FeyNoBg, Finegrain, INSPYRENET, BEN/BEN2/BEN3, BiRefNet, Lucida, SDMatte, SAM/SAM2/SAM3, Florence-2, YOLO, Big-Lama, and GroundingDINO.
@@ -835,7 +835,7 @@ SUPIR upscaling wrapper for ComfyUI
 <a href='https://github.com/yolain/ComfyUI-Yolain-Workflows'>
 <img src="https://avatars.githubusercontent.com/u/73304135?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/yolain/ComfyUI-Yolain-Workflows
 
-**Stars**: `2.3k` | **Created at**: `2024-05-13` | **Last updated**: `2026-12-27` | **Tags**: `Workflow Examples`
+**Stars**: `2.3k` | **Created at**: `2024-05-13` | **Last updated**: `2026-12-28` | **Tags**: `Workflow Examples`
 
 
 Some awesome comfyui workflows in here, and they are built using the comfyui-easy-use node package.
@@ -846,7 +846,7 @@ Some awesome comfyui workflows in here, and they are built using the comfyui-eas
 <a href='https://github.com/shanliuling/dsh-image-gen'>
 <img src="https://avatars.githubusercontent.com/u/83563400?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/shanliuling/dsh-image-gen
 
-**Stars**: `2.2k` | **Created at**: `2026-08-17` | **Last updated**: `2026-12-28`
+**Stars**: `2.2k` | **Created at**: `2026-08-17` | **Last updated**: `2026-12-29`
 
 
  可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit & compare images in chat, with 500+ prompts, gallery, multi-model workflows and ComfyUI.
@@ -857,7 +857,7 @@ Some awesome comfyui workflows in here, and they are built using the comfyui-eas
 <a href='https://github.com/zombieyang/sd-ppp'>
 <img src="https://avatars.githubusercontent.com/u/5595819?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/zombieyang/sd-ppp
 
-**Stars**: `2.2k` | **Created at**: `2024-03-29` | **Last updated**: `2026-12-28`
+**Stars**: `2.2k` | **Created at**: `2024-03-29` | **Last updated**: `2026-12-29`
 
 
 A Photoshop AI plugin
@@ -956,7 +956,7 @@ An intuitive GUI for GLIGEN that uses ComfyUI in the backend
 <a href='https://github.com/flybirdxx/ComfyUI-Qwen-TTS'>
 <img src="https://avatars.githubusercontent.com/u/26685745?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/flybirdxx/ComfyUI-Qwen-TTS
 
-**Stars**: `2.0k` | **Created at**: `2026-01-22` | **Last updated**: `2026-12-27`
+**Stars**: `2.0k` | **Created at**: `2026-01-22` | **Last updated**: `2026-12-29`
 
 
 A Simple Implementation of Qwen3-TTS's ComfyUI
@@ -971,7 +971,7 @@ A Simple Implementation of Qwen3-TTS's ComfyUI
 <a href='https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite'>
 <img src="https://avatars.githubusercontent.com/u/7365912?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
 
-**Stars**: `2.0k` | **Created at**: `2023-09-23` | **Last updated**: `2026-12-27` | **Tags**: `Custom Nodes` `Video`
+**Stars**: `2.0k` | **Created at**: `2023-09-23` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes` `Video`
 
 
 Nodes related to video workflows
@@ -998,7 +998,7 @@ OneDiff: An out-of-the-box acceleration library for diffusion models.
 <a href='https://github.com/WASasquatch/was-node-suite-comfyui'>
 <img src="https://avatars.githubusercontent.com/u/1151589?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/WASasquatch/was-node-suite-comfyui
 
-**Stars**: `1.9k` | **Created at**: `2023-03-24` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes`
+**Stars**: `1.9k` | **Created at**: `2023-03-24` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 Create images and finish them like a pro, with prompt edits, masking, retouching and film-grade color. Direct AI films, turn photos into Gaussian splat worlds, and build AI agents into modular, repeatable workflows you control. 860+ nodes for ComfyUI, 200+ example workflows, local or hosted LLMs with RAG and MCP, and no extra installs to start.
@@ -1020,7 +1020,7 @@ Workflow-to-APP、ScreenShare&FloatingVideo、GPT & 3D、SpeechRecognition&TTS
 <a href='https://github.com/AHEKOT/ComfyUI_VNCCS'>
 <img src="https://avatars.githubusercontent.com/u/119136212?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/AHEKOT/ComfyUI_VNCCS
 
-**Stars**: `1.9k` | **Created at**: `2025-09-27` | **Last updated**: `2026-12-28`
+**Stars**: `1.9k` | **Created at**: `2025-09-27` | **Last updated**: `2026-12-29`
 
 
 Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allows you to create unique characters with a consistent appearance across all images, which was previously a challenging task when using neural networks.
@@ -1042,7 +1042,7 @@ Visual Novel Character Creation Suite is a comprehensive tool for creating chara
 <a href='https://github.com/cubiq/ComfyUI_InstantID'>
 <img src="https://avatars.githubusercontent.com/u/427614?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/cubiq/ComfyUI_InstantID
 
-**Stars**: `1.8k` | **Created at**: `2024-01-27` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes`
+**Stars**: `1.8k` | **Created at**: `2024-01-27` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 None
@@ -1133,7 +1133,7 @@ Inference Microsoft Florence2 VLM
 <a href='https://github.com/YanWenKun/ComfyUI-Docker'>
 <img src="https://avatars.githubusercontent.com/u/58008456?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/YanWenKun/ComfyUI-Docker
 
-**Stars**: `1.7k` | **Created at**: `2023-03-17` | **Last updated**: `2026-12-26`
+**Stars**: `1.7k` | **Created at**: `2023-03-17` | **Last updated**: `2026-12-28`
 
 
 🐳Dockerfile for 🎨ComfyUI. | 容器镜像与启动脚本
@@ -1144,7 +1144,7 @@ Inference Microsoft Florence2 VLM
 <a href='https://github.com/willmiao/ComfyUI-Lora-Manager'>
 <img src="https://avatars.githubusercontent.com/u/11958890?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/willmiao/ComfyUI-Lora-Manager
 
-**Stars**: `1.7k` | **Created at**: `2025-01-27` | **Last updated**: `2026-12-27`
+**Stars**: `1.7k` | **Created at**: `2025-01-27` | **Last updated**: `2026-12-28`
 
 
 Visual model, recipe, and workflow manager with deep ComfyUI integration: custom loader and metadata nodes, one-click workflow actions, downloads, organization, and standalone support.
@@ -1187,7 +1187,7 @@ None
 <a href='https://github.com/huangserva/ComfyUI_MiniMaxH3_Director'>
 <img src="https://avatars.githubusercontent.com/u/201197786?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/huangserva/ComfyUI_MiniMaxH3_Director
 
-**Stars**: `1.7k` | **Created at**: `2026-08-04` | **Last updated**: `2026-12-27`
+**Stars**: `1.7k` | **Created at**: `2026-08-04` | **Last updated**: `2026-12-29`
 
 
 ComfyUI MiniMax H3 Director workflow
@@ -1213,7 +1213,7 @@ None
 <a href='https://github.com/Comfy-Org/workflow_templates'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/workflow_templates
 
-**Stars**: `1.6k` | **Created at**: `2025-02-28` | **Last updated**: `2026-12-28`
+**Stars**: `1.6k` | **Created at**: `2025-02-28` | **Last updated**: `2026-12-29`
 
 
 ComfyUI template workflows
@@ -1224,7 +1224,7 @@ ComfyUI template workflows
 <a href='https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context'>
 <img src="https://avatars.githubusercontent.com/u/262659861?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context
 
-**Stars**: `1.6k` | **Created at**: `2026-08-07` | **Last updated**: `2026-12-28`
+**Stars**: `1.6k` | **Created at**: `2026-08-07` | **Last updated**: `2026-12-29`
 
 
 Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins
@@ -1235,7 +1235,7 @@ Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue ac
 <a href='https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node'>
 <img src="https://avatars.githubusercontent.com/u/124877023?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node
 
-**Stars**: `1.6k` | **Created at**: `2023-04-24` | **Last updated**: `2026-12-27` | **Tags**: `Integration` `3D`
+**Stars**: `1.6k` | **Created at**: `2023-04-24` | **Last updated**: `2026-12-28` | **Tags**: `Integration` `3D`
 
 
 Used for AI model generation, next-generation Blender rendering engine, texture enhancement&generation (based on ComfyUI)
@@ -1283,7 +1283,7 @@ ComfyUI nodes for the Ultimate Stable Diffusion Upscale script by Coyote-A.
 <a href='https://github.com/VAST-AI-Research/TripoSplat'>
 <img src="https://avatars.githubusercontent.com/u/149052137?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/VAST-AI-Research/TripoSplat
 
-**Stars**: `1.6k` | **Created at**: `2026-06-01` | **Last updated**: `2026-12-26`
+**Stars**: `1.6k` | **Created at**: `2026-06-01` | **Last updated**: `2026-12-28`
 
 
 TripoSplat converts a single 2D image into high-quality and variable number of 3D Gaussians, developed by TripoAI.
@@ -1339,7 +1339,7 @@ An open source `vercel` like deployment platform for Comfy UI
 <a href='https://github.com/16131zzzzzzzz/EveryoneNobel'>
 <img src="https://avatars.githubusercontent.com/u/29753883?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/16131zzzzzzzz/EveryoneNobel
 
-**Stars**: `1.5k` | **Created at**: `2024-10-20` | **Last updated**: `2026-12-23`
+**Stars**: `1.5k` | **Created at**: `2024-10-20` | **Last updated**: `2026-12-28`
 
 
 A flexible framework powered by ComfyUI for generating personalized Nobel Prize images.
@@ -1354,10 +1354,10 @@ A flexible framework powered by ComfyUI for generating personalized Nobel Prize 
 <a href='https://github.com/scraed/LanPaint'>
 <img src="https://avatars.githubusercontent.com/u/10359359?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/scraed/LanPaint
 
-**Stars**: `1.5k` | **Created at**: `2025-02-27` | **Last updated**: `2026-12-24`
+**Stars**: `1.5k` | **Created at**: `2025-02-27` | **Last updated**: `2026-12-28`
 
 
-High quality training free inpaint for every stable diffusion model. Supports ComfyUI
+LanPaint / LanPaint+ (SoftPaint): training-free inpainting and soft-mask image/video editing for ComfyUI & diffusion models.
 <details><summary>Included Nodes (12)</summary>
 
  - <sub>LanPaint_AVDecode</sub>, <sub>LanPaint_AVEncode</sub>, <sub>LanPaint_ImageDecode</sub>, <sub>LanPaint_ImageEncode</sub>, <sub>LanPaint_KSampler</sub>, <sub>LanPaint_KSamplerAdvanced</sub>, <sub>LanPaint_MaskBlend</sub>, <sub>LanPaint_MiniMaxAudioDecode</sub>, <sub>LanPaint_MiniMaxAudioEncode</sub>, <sub>LanPaint_SamplerCustom</sub>, <sub>LanPaint_SamplerCustomAdvanced</sub>, <sub>LanPaint_VideoMaskEditor</sub>
@@ -1387,7 +1387,7 @@ SD变现宝：一键把comfyui工作流转换成小程序。
 <a href='https://github.com/jags111/efficiency-nodes-comfyui'>
 <img src="https://avatars.githubusercontent.com/u/5968619?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/jags111/efficiency-nodes-comfyui
 
-**Stars**: `1.5k` | **Created at**: `2023-08-31` | **Last updated**: `2026-12-28` | **Tags**: `Custom Nodes`
+**Stars**: `1.5k` | **Created at**: `2023-08-31` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 A collection of ComfyUI custom nodes.- Awesome smart way to work with nodes!
@@ -1463,7 +1463,7 @@ Unofficial implementation of InstantID for ComfyUI
 <a href='https://github.com/Gourieff/ComfyUI-ReActor'>
 <img src="https://avatars.githubusercontent.com/u/85128026?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Gourieff/ComfyUI-ReActor
 
-**Stars**: `1.4k` | **Created at**: `2025-01-17` | **Last updated**: `2026-12-27`
+**Stars**: `1.4k` | **Created at**: `2025-01-17` | **Last updated**: `2026-12-29`
 
 
 Fast and Simple Face Swap Extension Node for ComfyUI (SFW)
@@ -1515,7 +1515,7 @@ Nodes for image juxtaposition for Flux in ComfyUI
 <a href='https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes'>
 <img src="https://avatars.githubusercontent.com/u/42118269?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes
 
-**Stars**: `1.4k` | **Created at**: `2023-06-10` | **Last updated**: `2026-12-25` | **Tags**: `Custom Nodes`
+**Stars**: `1.4k` | **Created at**: `2023-06-10` | **Last updated**: `2026-12-29` | **Tags**: `Custom Nodes`
 
 
 Custom nodes for SDXL and SD1.5 including Multi-ControlNet, LoRA, Aspect Ratio, Process Switches, and many more nodes.
@@ -1546,7 +1546,7 @@ Turn any face into a video game character, pixel art, claymation, 3D or toy
 <a href='https://github.com/T8mars/comfyui-minimax-h3-audio-T8'>
 <img src="https://avatars.githubusercontent.com/u/96167788?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/T8mars/comfyui-minimax-h3-audio-T8
 
-**Stars**: `1.3k` | **Created at**: `2026-08-05` | **Last updated**: `2026-12-27`
+**Stars**: `1.3k` | **Created at**: `2026-08-05` | **Last updated**: `2026-12-28`
 
 
 None
@@ -1568,7 +1568,7 @@ some wyrde workflows for comfyUI
 <a href='https://github.com/vipshop/cache-dit'>
 <img src="https://avatars.githubusercontent.com/u/7145544?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/vipshop/cache-dit
 
-**Stars**: `1.3k` | **Created at**: `2025-06-12` | **Last updated**: `2026-12-28`
+**Stars**: `1.3k` | **Created at**: `2025-06-12` | **Last updated**: `2026-12-29`
 
 
 A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs.
@@ -1579,7 +1579,7 @@ A PyTorch-native inference engine with cache, parallelism, quantization and cpu 
 <a href='https://github.com/diodiogod/TTS-Audio-Suite'>
 <img src="https://avatars.githubusercontent.com/u/160325160?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/diodiogod/TTS-Audio-Suite
 
-**Stars**: `1.3k` | **Created at**: `2025-08-06` | **Last updated**: `2026-12-26`
+**Stars**: `1.3k` | **Created at**: `2025-08-06` | **Last updated**: `2026-12-28`
 
 
 A ComfyUI custom node integration for local multi-engine multi-language Text-to-Speech and Voice Conversion. Supports: RVC, Echo-TTS, Qwen3-TTS, Cozy Voice 3, Step Audio EditX, IndexTTS-2, Chatterbox (classic and multilingual), F5-TTS, Higgs Audio 2, 3, and VibeVoice with unlimited text length, SRT timing, Character support, and many audio tools
@@ -1628,4 +1628,4 @@ Code can be found in [main.py](main.py). Manual tags are stored in [tags.yml](ta
 
 All rights belong to the original authors of the repositories.
 
-### Automatically updated on: 2026-12-28 05:19:09 UTC
+### Automatically updated on: 2026-12-29 06:23:34 UTC

@@ -40,7 +40,7 @@ A user-friendly plug-in that makes it easy to generate stable diffusion images i
 <a href='https://github.com/Comfy-Org/ComfyUI'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI
 
-**Stars**: `153.5k` | **Created at**: `2023-01-17`
+**Stars**: `153.7k` | **Created at**: `2023-01-17`
 
 
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
@@ -1120,7 +1120,7 @@ None
 **Stars**: `1.5k` | **Created at**: `2025-02-27`
 
 
-High quality training free inpaint for every stable diffusion model. Supports ComfyUI
+LanPaint / LanPaint+ (SoftPaint): training-free inpainting and soft-mask image/video editing for ComfyUI & diffusion models.
 <details><summary>Included Nodes (12)</summary>
 
  - <sub>LanPaint_AVDecode</sub>, <sub>LanPaint_AVEncode</sub>, <sub>LanPaint_ImageDecode</sub>, <sub>LanPaint_ImageEncode</sub>, <sub>LanPaint_KSampler</sub>, <sub>LanPaint_KSamplerAdvanced</sub>, <sub>LanPaint_MaskBlend</sub>, <sub>LanPaint_MiniMaxAudioDecode</sub>, <sub>LanPaint_MiniMaxAudioEncode</sub>, <sub>LanPaint_SamplerCustom</sub>, <sub>LanPaint_SamplerCustomAdvanced</sub>, <sub>LanPaint_VideoMaskEditor</sub>
@@ -1303,7 +1303,7 @@ Visual Novel Character Creation Suite is a comprehensive tool for creating chara
 <a href='https://github.com/ATH-MaaS/Pixelle-Video'>
 <img src="https://avatars.githubusercontent.com/u/172576026?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/ATH-MaaS/Pixelle-Video
 
-**Stars**: `31.1k` | **Created at**: `2025-11-07`
+**Stars**: `31.2k` | **Created at**: `2025-11-07`
 
 
 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine
@@ -1484,7 +1484,7 @@ One-click character swap for videos: an open-source, local Higgsfield Genjutsu a
 <a href='https://github.com/anhao/ai-pose-gallery-zh'>
 <img src="https://avatars.githubusercontent.com/u/9844218?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/anhao/ai-pose-gallery-zh
 
-**Stars**: `12.2k` | **Created at**: `2026-10-27`
+**Stars**: `12.8k` | **Created at**: `2026-10-27`
 
 
 Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
@@ -1495,7 +1495,7 @@ Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery
 <a href='https://github.com/atuizz/posewear'>
 <img src="https://avatars.githubusercontent.com/u/126986640?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/atuizz/posewear
 
-**Stars**: `2.8k` | **Created at**: `2026-10-30`
+**Stars**: `2.9k` | **Created at**: `2026-10-30`
 
 
 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser
@@ -1506,7 +1506,7 @@ Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery
 <a href='https://github.com/sfumato-ai/tela'>
 <img src="https://avatars.githubusercontent.com/u/357903575?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/sfumato-ai/tela
 
-**Stars**: `3.2k` | **Created at**: `2026-11-29`
+**Stars**: `3.3k` | **Created at**: `2026-11-29`
 
 
 Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
