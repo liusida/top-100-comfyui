@@ -40,7 +40,7 @@ A user-friendly plug-in that makes it easy to generate stable diffusion images i
 <a href='https://github.com/Comfy-Org/ComfyUI'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI
 
-**Stars**: `153.7k` | **Created at**: `2023-01-17`
+**Stars**: `153.9k` | **Created at**: `2023-01-17`
 
 
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
@@ -1440,7 +1440,7 @@ Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue ac
 <a href='https://github.com/shanliuling/dsh-image-gen'>
 <img src="https://avatars.githubusercontent.com/u/83563400?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/shanliuling/dsh-image-gen
 
-**Stars**: `2.2k` | **Created at**: `2026-08-17`
+**Stars**: `2.3k` | **Created at**: `2026-08-17`
 
 
  可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit & compare images in chat, with 500+ prompts, gallery, multi-model workflows and ComfyUI.
@@ -1462,7 +1462,7 @@ Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 �
 <a href='https://github.com/neuregex/freefield'>
 <img src="https://avatars.githubusercontent.com/u/47640766?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/neuregex/freefield
 
-**Stars**: `2.5k` | **Created at**: `2026-10-20`
+**Stars**: `2.6k` | **Created at**: `2026-10-20`
 
 
 Open-source Higgsfield on ComfyUI: 120 image, video, VFX and audio apps, every model open weights; runs on Modal or your own GPU
@@ -1484,7 +1484,7 @@ One-click character swap for videos: an open-source, local Higgsfield Genjutsu a
 <a href='https://github.com/anhao/ai-pose-gallery-zh'>
 <img src="https://avatars.githubusercontent.com/u/9844218?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/anhao/ai-pose-gallery-zh
 
-**Stars**: `12.8k` | **Created at**: `2026-10-27`
+**Stars**: `13.1k` | **Created at**: `2026-10-27`
 
 
 Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
@@ -1506,7 +1506,7 @@ Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery
 <a href='https://github.com/sfumato-ai/tela'>
 <img src="https://avatars.githubusercontent.com/u/357903575?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/sfumato-ai/tela
 
-**Stars**: `3.3k` | **Created at**: `2026-11-29`
+**Stars**: `3.4k` | **Created at**: `2026-11-29`
 
 
 Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
