@@ -7,7 +7,7 @@
 <a href='https://github.com/Comfy-Org/ComfyUI_frontend'>
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="50" height="50"></a> &nbsp; &nbsp; https://github.com/Comfy-Org/ComfyUI_frontend
 
-**Stars**: `2.2k` | **Created at**: `2026-12-31`
+**Stars**: `2.2k` | **Created at**: `2027-01-01`
 
 
 Official front-end implementation of ComfyUI
